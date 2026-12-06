@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Catatan Kas</string>
+    <string name="judul_utama">Catatan Kas Harian</string>
+    <string name="saldo_awal">Saldo: Rp 0</string>
+    <string name="btn_tambah_transaksi">Tambah Transaksi</string>
+    <string name="judul_input">Input Transaksi Baru</string>
+    <string name="hint_keterangan">Keterangan (contoh: Makan siang)</string>
+    <string name="hint_nominal">Nominal (contoh: 25000)</string>
+    <string name="opsi_pemasukan">Pemasukan</string>
+    <string name="opsi_pengeluaran">Pengeluaran</string>
+    <string name="btn_simpan">Simpan Transaksi</string>
+</resources>
